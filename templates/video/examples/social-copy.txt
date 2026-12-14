@@ -1,0 +1,1 @@
+Add a task, check it off, then see only what is done. A 25-second tour of a tiny task list.
